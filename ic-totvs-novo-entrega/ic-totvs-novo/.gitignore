@@ -1,0 +1,19 @@
+# Build do Maven
+target/
+
+# Logs e saidas locais
+*.log
+*.tmp
+relatorio-*.txt
+
+# Arquivos de IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Sistema
+.DS_Store
